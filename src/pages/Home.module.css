@@ -1,6 +1,6 @@
 .hero {
   min-height: 100vh;
-  padding-top: 72px;
+  padding: 120px 5vw 100px;   /* top clears the navbar, bottom leaves room for corners */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -8,8 +8,16 @@
   text-align: center;
   position: relative;
   overflow: hidden;
-  padding-left: 5vw;
-  padding-right: 5vw;
+}
+
+.statsRow {
+  position: static;           /* was absolute, this was the cause */
+  transform: none;
+  margin-top: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4rem;
 }
 
 .glow {
@@ -95,13 +103,6 @@
   gap: 1rem;
   flex-wrap: wrap;
   justify-content: center;
-}
-
-.statsRow {
-  position: absolute;
-  bottom: 4vh; left: 50%;
-  transform: translateX(-50%);
-  display: flex; gap: 4rem;
 }
 
 .stat { text-align: center; }
